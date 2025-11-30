@@ -1,0 +1,62 @@
+antecedents,consequents,support,confidence,lift
+"{'pink regency teacup and saucer', 'roses regency teacup and saucer'}",{'green regency teacup and saucer'},0.026916964640444973,0.9048414023372287,17.950627071391562
+"{'pink regency teacup and saucer', 'green regency teacup and saucer'}",{'roses regency teacup and saucer'},0.026916964640444973,0.8562401263823064,16.17378159928154
+{'pink regency teacup and saucer'},{'green regency teacup and saucer'},0.031436233611442196,0.8263707571801567,16.393893169043977
+"{'jumbo storage bag suki', 'jumbo bag pink polkadot'}",{'jumbo bag red retrospot'},0.020510528406833532,0.8019417475728156,7.718880989066069
+"{'regency cakestand 3 tier', 'green regency teacup and saucer'}",{'roses regency teacup and saucer'},0.02026221692491061,0.8015717092337918,15.141133149279206
+{'pink regency teacup and saucer'},{'roses regency teacup and saucer'},0.02974771553436631,0.7819843342036553,14.771141232199628
+"{'regency cakestand 3 tier', 'roses regency teacup and saucer'}",{'green regency teacup and saucer'},0.02026221692491061,0.7771428571428571,15.417289232934554
+{'green regency teacup and saucer'},{'roses regency teacup and saucer'},0.03814064362336114,0.7566502463054187,14.29259789831699
+{'roses regency teacup and saucer'},{'green regency teacup and saucer'},0.03814064362336114,0.7204502814258912,14.29259789831699
+{'gardeners kneeling pad cup of tea'},{'gardeners kneeling pad keep calm'},0.027115613825983313,0.7203166226912928,15.886413487964811
+{'pink regency teacup and saucer'},"{'green regency teacup and saucer', 'roses regency teacup and saucer'}",0.026916964640444973,0.7075718015665795,18.55164817232376
+"{'green regency teacup and saucer', 'roses regency teacup and saucer'}",{'pink regency teacup and saucer'},0.026916964640444973,0.7057291666666666,18.55164817232376
+{'charlotte bag pink polkadot'},{'red retrospot charlotte bag'},0.02592371871275328,0.702557200538358,13.68152010642203
+{'dotcom postage'},{'jumbo bag red retrospot'},0.02408621374652364,0.6850282485875706,6.5935606183361966
+{'jumbo bag pears'},{'jumbo bag apples'},0.020162892332141438,0.6823529411764706,14.048935402381813
+{'jumbo bag pink polkadot'},{'jumbo bag red retrospot'},0.04097139451728248,0.6773399014778325,6.519558439845906
+{'jumbo bag scandinavian blue paisley'},{'jumbo bag red retrospot'},0.022248708780294002,0.6767371601208461,6.51375691022627
+{'paper chain kit vintage christmas'},"{""paper chain kit 50's christmas""}",0.027413587604290822,0.673170731707317,11.685315391084945
+{'strawberry charlotte bag'},{'red retrospot charlotte bag'},0.024135876042908223,0.6731301939058171,13.108461880548871
+{'red hanging heart t-light holder'},{'white hanging heart t-light holder'},0.02458283671036949,0.6680161943319839,5.951846942065853
+{'alarm clock bakelike green'},{'alarm clock bakelike red'},0.03178386968613429,0.653061224489796,12.511932270529526
+{'jumbo bag strawberry'},{'jumbo bag red retrospot'},0.02666865315852205,0.6509090909090909,6.2651555710064315
+{'dolly girl lunch box'},{'spaceboy lunch box'},0.026718315454906636,0.6329411764705882,14.161003921568627
+{'jumbo  bag baroque black white'},{'jumbo bag red retrospot'},0.029052443384982123,0.6270096463022509,6.0351177045612445
+{'jumbo bag spaceboy design'},{'jumbo bag red retrospot'},0.021354787445371472,0.625,6.015774378585086
+{'green regency teacup and saucer'},{'pink regency teacup and saucer'},0.031436233611442196,0.6236453201970444,16.393893169043977
+{'jumbo bag woodland animals'},{'jumbo bag red retrospot'},0.026569328565752882,0.6199304750869062,5.966978989651025
+{'jumbo storage bag suki'},{'jumbo bag red retrospot'},0.03595550258243941,0.6114864864864865,5.885703581210274
+{'alarm clock bakelike red'},{'alarm clock bakelike green'},0.03178386968613429,0.6089438629876308,12.511932270529524
+{'woodland charlotte bag'},{'red retrospot charlotte bag'},0.02512912197059992,0.6059880239520958,11.800942795260545
+{'alarm clock bakelike pink'},{'alarm clock bakelike red'},0.02334127930075487,0.6002554278416348,11.500231489076269
+{'jumbo bag pink vintage paisley'},{'jumbo bag red retrospot'},0.025725069527214938,0.5988439306358382,5.764015959504416
+{'gardeners kneeling pad keep calm'},{'gardeners kneeling pad cup of tea'},0.027115613825983313,0.5980284775465499,15.886413487964813
+{'spaceboy lunch box'},{'dolly girl lunch box'},0.026718315454906636,0.5977777777777779,14.161003921568629
+{'jumbo storage bag skulls'},{'jumbo bag red retrospot'},0.020560190703218118,0.5872340425531916,5.6522680118790944
+{'jumbo shopper vintage red paisley'},{'jumbo bag red retrospot'},0.03377036154151768,0.5787234042553191,5.570351084170701
+{'charlotte bag suki design'},{'red retrospot charlotte bag'},0.025178784266984507,0.5748299319727891,11.194173607547468
+{'strawberry charlotte bag'},{'charlotte bag suki design'},0.0206098529996027,0.574792243767313,13.122467823694574
+"{'jumbo bag red retrospot', 'jumbo storage bag suki'}",{'jumbo bag pink polkadot'},0.020510528406833532,0.5704419889502763,9.430558201562203
+{'strawberry charlotte bag'},{'woodland charlotte bag'},0.020162892332141438,0.5623268698060941,13.560495629240133
+{'roses regency teacup and saucer'},{'pink regency teacup and saucer'},0.02974771553436631,0.5619136960600375,14.771141232199627
+{'jumbo bag apples'},{'jumbo bag red retrospot'},0.027115613825983313,0.558282208588957,5.373599690318948
+{'lunch bag pink polkadot'},{'lunch bag red retrospot'},0.030095351609058404,0.5559633027522937,7.1578497853070235
+{'wooden frame antique white'},{'wooden picture frame white finish'},0.02676797775129122,0.5550978372811535,10.161318228630279
+{'recycling bag retrospot'},{'jumbo bag red retrospot'},0.0206098529996027,0.5548128342245989,5.340206132861628
+{'charlotte bag pink polkadot'},{'charlotte bag suki design'},0.020361541517679778,0.5518169582772544,12.597943618901128
+{'60 teatime fairy cake cases'},{'pack of 72 retrospot cake cases'},0.022497020262216925,0.5471014492753623,8.345783926218708
+{'woodland charlotte bag'},{'charlotte bag suki design'},0.02264600715137068,0.5461077844311377,12.467603568373457
+{'green regency teacup and saucer'},"{'pink regency teacup and saucer', 'roses regency teacup and saucer'}",0.026916964640444973,0.5339901477832512,17.950627071391562
+{'alarm clock bakelike pink'},{'alarm clock bakelike green'},0.020758839888756455,0.5338441890166028,10.968863867386036
+{'heart of wicker large'},{'heart of wicker small'},0.024483512117600317,0.5323974082073434,8.926190018037524
+"{'green regency teacup and saucer', 'roses regency teacup and saucer'}",{'regency cakestand 3 tier'},0.02026221692491061,0.5312500000000001,5.378205128205129
+{'jumbo bag woodland animals'},{'jumbo storage bag suki'},0.022298371076678584,0.5202780996523755,8.848243086655602
+{'charlotte bag suki design'},{'woodland charlotte bag'},0.02264600715137068,0.5170068027210885,12.467603568373457
+{'lunch bag woodland'},{'lunch bag red retrospot'},0.02612236789829162,0.5166994106090373,6.652339726357785
+{'lunch bag suki design'},{'lunch bag red retrospot'},0.027612236789829162,0.5124423963133641,6.597532028239066
+{'roses regency teacup and saucer'},"{'pink regency teacup and saucer', 'green regency teacup and saucer'}",0.026916964640444973,0.5084427767354597,16.17378159928154
+{'red retrospot charlotte bag'},{'charlotte bag pink polkadot'},0.02592371871275328,0.504835589941973,13.68152010642203
+{'lunch bag  black skull.'},{'lunch bag red retrospot'},0.03183353198251887,0.5035349567949725,6.482851592086679
+{'green regency teacup and saucer'},{'regency cakestand 3 tier'},0.025278108859753675,0.5014778325123153,5.076801224468567
+"{'jumbo bag red retrospot', 'jumbo bag pink polkadot'}",{'jumbo storage bag suki'},0.020510528406833532,0.5006060606060606,8.513685503685505
